@@ -18,7 +18,7 @@ def create_access_token(data:dict) :
     return encode_jwt
 
 def get_current_user(token : str=Depends(oauth2_scheme)):
-    credential_exception = HTTPException(status_code=status.HTTP_401_UNAUTHORIZED,detail="not authorized")
+    credential_exception = HTTPException(status_code=status.HTTP_401_UgNAUTHORIZED,detail="not authorized")
 
     try :
         payload = jwt.decode(token,SECRET_KEY,algorithms=ALGORITHM)
