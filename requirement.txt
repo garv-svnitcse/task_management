@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pymysql
+python-jose[cryptography]
+passlib[argon2]
+python-multipart
